@@ -17,9 +17,9 @@ Good to know:
 
 ## Screenshots
 
-| Record | Deck | Nothing playing | Sign in |
+| Record | Deck | Sign in | Sign out |
 | --- | --- | --- | --- |
-| <img src="screenshots/record.jpg" width="200"> | <img src="screenshots/deck.jpg" width="200"> | <img src="screenshots/idle.jpg" width="200"> | <img src="screenshots/login.jpg" width="200"> |
+| <img src="screenshots/record.jpg" width="200"> | <img src="screenshots/deck.jpg" width="200"> | <img src="screenshots/login.jpg" width="200"> | <img src="screenshots/signout.jpg" width="200"> |
 
 Turn the phone sideways and the turntable fills the screen.
 
